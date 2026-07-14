@@ -780,7 +780,7 @@ MIT
         </a>
       </td>
       <td align="center" width="280">
-        <img src="https://img-reg-ab.imagency.cn/e/19467f4b916c082ee6ef3b9d81aa9ecb.png" width="200" alt="微信赞赏" />
+        <img src="https://github.com/user-attachments/assets/a1065a8d-2844-4765-b45f-403f23348d84" width="200" alt="微信赞赏" />
         <br/>
         <b>微信赞赏</b>
       </td>
